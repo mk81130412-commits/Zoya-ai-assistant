@@ -1,0 +1,10 @@
+{
+  "name": "Zoya - AI Voice Assistant",
+  "description": "A sassy, witty, and intelligent Indian female AI voice assistant with a dark luxury desktop UI.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
